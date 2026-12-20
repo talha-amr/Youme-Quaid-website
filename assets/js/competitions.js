@@ -130,7 +130,7 @@ const COMPETITIONS = {
     "deadline": "Wed, 23 Dec · 6 PM PKT"
   },
   "hack": {
-    "title": "Mini Hackathon",
+    "title": "Web Hackathon",
     "fee": 400,
     "subtitle": "Digital Pakistan · Quaid’s Vision, Today’s Tech",
     "intro": "Connect one of Quaid-e-Azam’s principles to a real problem in Pakistan and build a working digital prototype.",
@@ -138,19 +138,19 @@ const COMPETITIONS = {
       [
         "About the challenge",
         [
-          "Open to BSSE and BSCS students. Teams of 3–4 members, ideally mixing both programmes.",
+          "Open to BSSE and BSCS students. Teams have only 2 members.",
           "Choose a principle of Quaid-e-Azam—unity, faith, discipline, integrity, education or equal citizenship—and connect it to a real problem in Pakistan.",
           "Build a practical, working digital prototype for daily life, government services or another citizen-facing sector."
         ]
       ],
       [
-        "Day 1 schedule · 23 December",
+        "Venue and time · 23 December",
         [
-          "0:00–0:30: opening and a short talk on Quaid’s vision.",
-          "0:30–1:00: problem statements revealed and rules explained.",
-          "1:00–1:30: choose a statement and submit a one-line plan—principle, problem and solution—for approval.",
-          "1:30–5:30: build time with two mentor check-ins.",
-          "5:30–6:00: submit the working prototype and one-page summary."
+          "Venue: Main Lab – Lab B.",
+          "Everyone must stay in the lab from 11:00 AM to 4:00 PM.",
+          "The problem will be revealed at 11:00 AM sharp.",
+          "Work in the lab from 11:00 AM to 3:00 PM. After 3:00 PM, you may go home and continue working.",
+          "The GitHub repository will close on 24 December at 11:00 AM—exactly 24 hours after the problem starts. No push will be accepted after that."
         ]
       ],
       [
@@ -158,32 +158,33 @@ const COMPETITIONS = {
         [
           "No coding before the problem statements are revealed.",
           "Submit a one-line plan for approval before building.",
-          "At the end of Day 1, submit a working prototype, one-page summary and feature list.",
+          "At the end of Day 1, submit your prototype with a one-page summary and feature list.",
           "The summary must cover Quaid’s principle, the problem, the solution and who benefits.",
           "A feature counts only if it works in the live demo. Mockups without working functionality earn little.",
-          "AI tools may be used only as a helper. AI must not be the theme or core feature.",
+          "AI use is allowed, but evaluation checks your thought process and idea. A solution made only by AI will not be enough.",
+          "Web apps will go through security testing for vulnerabilities.",
           "All work must be created during the event. Respect the code of conduct and judges’ decisions."
         ]
       ],
       [
-        "Judging · 100 points",
+        "Evaluation and results",
         [
-          "Working features tested live: 35 · Link to Quaid’s vision and problem clarity: 20 · Usefulness and impact for Pakistan: 20 · Presentation and demo: 15 · Innovation: 10.",
-          "Day 2: short preparation, then 5-minute live demos—3 minutes to demo and 2 minutes for Q&A.",
-          "If teams tie, the higher working-features score wins. If still tied, judges vote."
+          "Evaluation checks the working features, link to Quaid’s vision, usefulness, presentation and innovation.",
+          "The idea and thought process will be assessed, and web apps will be security tested.",
+          "The web hackathon result will be announced on 24 December after the repository closes at 11:00 AM."
         ]
       ],
       [
         "What to bring",
         [
-          "Bring laptops and chargers, any required hardware, student IDs and a laptop-friendly demo setup.",
-          "An offline backup is recommended in case of weak internet."
+          "Bring your own laptop and internet backup. University internet will be available.",
+          "Bring chargers, required hardware and your student ID."
         ]
       ]
     ],
     "registration": "https://docs.google.com/forms/d/e/1FAIpQLSdFVUng56yqC36Bt8xdzV6EVsecf0gO17jFacfx7KrJ-TYzSg/viewform?usp=publish-editor",
-    "date": "Wednesday, 23 December 2026",
-    "venue": "Main Lab",
+    "date": "Wednesday, 23 December 2026 · 11:00 AM",
+    "venue": "Main Lab – Lab B",
     "deadline": "Tue, 22 Dec · 6 PM PKT"
   },
   "ui": {
@@ -195,7 +196,7 @@ const COMPETITIONS = {
       [
         "The design challenge",
         [
-          "Teams of 3–4 members design the same mobile civic app, Citizen Companion.",
+          "Teams have only 2 members and design the same mobile civic app, Citizen Companion.",
           "Help citizens report local issues and understand or track public services with clear steps, fees, documents and status.",
           "Choose one primary user and connect the design to at least one Quaid principle: unity, faith, discipline, integrity, education or equal citizenship."
         ]
@@ -218,32 +219,33 @@ const COMPETITIONS = {
         ]
       ],
       [
-        "Rules",
+        "Final rules",
         [
           "No design work before the brief is revealed. Research and inspiration collection beforehand is fine.",
           "Everyone must design Citizen Companion as described in the brief.",
           "At the start of Day 1, state which bonus awards you want to enter: multilingual, cultural and/or vision-inspired.",
-          "A prototype counts only for what works when clicked through. Static screens earn few usability points.",
+          "Tools such as Figma are allowed. Credit all UI kits, icons, fonts and templates.",
+          "The design thinking and decisions must be the team’s own.",
           "Judges’ decisions are final."
         ]
       ],
       [
-        "Day 1 schedule · 23 December",
+        "Venue and time · 23 December",
         [
-          "0:00–0:45: opening, talk on Quaid’s vision, brief reveal and rules.",
-          "0:45–1:30: pick the primary user, principle and one-line plan for approval.",
-          "1:30–2:30: create user flows and key sketches.",
-          "2:30–4:30: produce high-fidelity designs in Figma or similar.",
-          "4:30–5:30: build the clickable prototype and test it with one outsider.",
-          "5:30–6:00: submit all deliverables."
+          "Venue: Main Lab – Lab B.",
+          "Everyone must stay in the lab from 11:00 AM to 4:00 PM.",
+          "The problem will be revealed at 11:00 AM sharp.",
+          "Working time is 11:00 AM to 3:00 PM—4 hours only.",
+          "Bring your own laptop and your own internet. University internet will be available as backup.",
+          "Submit your work on Google Drive. The Drive will close at 4:00 PM; no upload will be accepted after that."
         ]
       ],
       [
-        "Main judging · 100 points",
+        "Evaluation and results",
         [
-          "Understanding of user and problem: 20 · Usability and user flow: 25 · Quaid’s vision: 15 · Visual design and consistency: 15 · Accessibility and local fit: 15 · Presentation: 10.",
-          "Day 2: 5-minute presentations—3 minutes for the demo and 2 minutes for Q&A.",
-          "For a main-prize tie, the higher usability score wins; if still tied, judges vote."
+          "Evaluation checks your thought process and idea. A solution made only by AI will not be enough.",
+          "AI use is allowed.",
+          "The UI/UX result will be announced on 24 December."
         ]
       ],
       [
@@ -257,8 +259,8 @@ const COMPETITIONS = {
       ]
     ],
     "registration": "https://docs.google.com/forms/d/e/1FAIpQLSf9Ae2o91r6WJpNGdjBiGDeVH51GGkRKJ98kFp1h1eISFghmA/viewform?usp=publish-editor",
-    "date": "Wednesday, 23 December 2026",
-    "venue": "Main Lab",
+    "date": "Wednesday, 23 December 2026 · 11:00 AM",
+    "venue": "Main Lab – Lab B",
     "deadline": "Tue, 22 Dec · 6 PM PKT"
   },
   "skit": {
