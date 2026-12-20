@@ -136,37 +136,55 @@ const COMPETITIONS = {
     "intro": "Connect one of Quaid-e-Azam’s principles to a real problem in Pakistan and build a working digital prototype.",
     "sections": [
       [
-        "Eligibility and format",
+        "About the challenge",
         [
-          "Open to BSSE and BSCS students. Teams of 3–4 members.",
-          "23 December: problem reveal, plan approval and a six-hour build session. The supplied brief also specifies live demos and judging on 24 December.",
-          "Choose a problem linked to unity, faith, discipline, integrity, education or equal citizenship."
+          "Open to BSSE and BSCS students. Teams of 3–4 members, ideally mixing both programmes.",
+          "Choose a principle of Quaid-e-Azam—unity, faith, discipline, integrity, education or equal citizenship—and connect it to a real problem in Pakistan.",
+          "Build a practical, working digital prototype for daily life, government services or another citizen-facing sector."
         ]
       ],
       [
-        "Rules and deliverables",
+        "Day 1 schedule · 23 December",
         [
-          "No coding before problem statements are revealed. Get your one-line plan approved before building.",
-          "Submit a working prototype, one-page summary and feature list by the end of Day 1.",
-          "All work must be created during the event. AI is allowed as a helper only; it must not be the core feature or theme.",
-          "Bring laptops, chargers and student IDs. An offline demo backup is recommended."
+          "0:00–0:30: opening and a short talk on Quaid’s vision.",
+          "0:30–1:00: problem statements revealed and rules explained.",
+          "1:00–1:30: choose a statement and submit a one-line plan—principle, problem and solution—for approval.",
+          "1:30–5:30: build time with two mentor check-ins.",
+          "5:30–6:00: submit the working prototype and one-page summary."
+        ]
+      ],
+      [
+        "Rules and required deliverables",
+        [
+          "No coding before the problem statements are revealed.",
+          "Submit a one-line plan for approval before building.",
+          "At the end of Day 1, submit a working prototype, one-page summary and feature list.",
+          "The summary must cover Quaid’s principle, the problem, the solution and who benefits.",
+          "A feature counts only if it works in the live demo. Mockups without working functionality earn little.",
+          "AI tools may be used only as a helper. AI must not be the theme or core feature.",
+          "All work must be created during the event. Respect the code of conduct and judges’ decisions."
         ]
       ],
       [
         "Judging · 100 points",
         [
-          "Working features: 35 · Quaid’s vision and problem clarity: 20 · Usefulness and impact: 20 · Presentation and demo: 15 · Innovation: 10.",
-          "Live demo: 3 minutes, followed by 2 minutes of Q&A."
+          "Working features tested live: 35 · Link to Quaid’s vision and problem clarity: 20 · Usefulness and impact for Pakistan: 20 · Presentation and demo: 15 · Innovation: 10.",
+          "Day 2: short preparation, then 5-minute live demos—3 minutes to demo and 2 minutes for Q&A.",
+          "If teams tie, the higher working-features score wins. If still tied, judges vote."
+        ]
+      ],
+      [
+        "What to bring",
+        [
+          "Bring laptops and chargers, any required hardware, student IDs and a laptop-friendly demo setup.",
+          "An offline backup is recommended in case of weak internet."
         ]
       ]
     ],
-    "pdf": "Digital Pakistan Mini Hackathon Event Pack.pdf",
-    "pdf_label": "Download full hackathon event pack (PDF)",
     "registration": "https://docs.google.com/forms/d/e/1FAIpQLSdFVUng56yqC36Bt8xdzV6EVsecf0gO17jFacfx7KrJ-TYzSg/viewform?usp=publish-editor",
     "date": "Wednesday, 23 December 2026",
     "venue": "Main Lab",
-    "deadline": "Tue, 22 Dec · 6 PM PKT",
-    "pdf_url": "assets/pdfs/mini-hackathon-event-pack.pdf"
+    "deadline": "Tue, 22 Dec · 6 PM PKT"
   },
   "ui": {
     "title": "UI/UX Design Sprint",
@@ -175,44 +193,73 @@ const COMPETITIONS = {
     "intro": "Design a mobile civic app that lets citizens report local issues and understand or track public services.",
     "sections": [
       [
-        "Format",
+        "The design challenge",
         [
-          "Teams of 3–4 members. Everyone designs the same Citizen Companion app.",
-          "23 December: brief reveal and a six-hour design session. The supplied brief also specifies presentations and judging on 24 December.",
-          "Choose a primary user and connect your design to at least one Quaid principle."
+          "Teams of 3–4 members design the same mobile civic app, Citizen Companion.",
+          "Help citizens report local issues and understand or track public services with clear steps, fees, documents and status.",
+          "Choose one primary user and connect the design to at least one Quaid principle: unity, faith, discipline, integrity, education or equal citizenship."
         ]
       ],
       [
-        "Required deliverables",
+        "Required deliverables · end of Day 1",
         [
-          "User snapshot (one page), user flows, clickable Figma or similar prototype, one-page design rationale, and a usability test note from at least one person outside your team.",
-          "Six end-to-end flows: first launch, report an issue, track a report, service guide, confirm or dispute a resolution, and help/accessibility."
+          "One-page user snapshot, diagrams for the required user flows, a clickable Figma or similar prototype, and a one-page design rationale.",
+          "Usability test note from at least one person outside the team, including what changed after testing.",
+          "Six end-to-end flows: first launch and language choice, report an issue, track a report, service guide, confirm or dispute a resolution, and help/accessibility."
         ]
       ],
       [
-        "Rules and design requirements",
+        "Design requirements",
         [
-          "No design work before the brief is revealed. Prior research is allowed.",
-          "Mobile-first design with Urdu and English in the core flows. Support low-literacy users, basic phones, accessible contrast and low-bandwidth/offline states.",
-          "Credit all UI kits, icons, fonts and templates. AI may assist, but design thinking must be your own.",
-          "Declare bonus award categories at the start: multilingual, cultural, and/or vision-inspired design."
+          "Design for a small, basic smartphone screen and support Urdu and English in the core flows.",
+          "Support low-literacy, low-vision and older users; use accessible contrast and clear low-bandwidth, offline and failure states.",
+          "Use realistic sample content, respect the Quaid’s name and image, and credit every UI kit, icon set, font or template.",
+          "AI tools may help, but the design thinking and decisions must remain the team’s own."
         ]
       ],
       [
-        "Judging · 100 points",
+        "Rules",
         [
-          "User/problem understanding: 20 · Usability and flows: 25 · Quaid’s vision: 15 · Visual consistency: 15 · Accessibility/local fit: 15 · Presentation: 10.",
-          "Five-minute presentation: 3-minute demo and 2-minute Q&A."
+          "No design work before the brief is revealed. Research and inspiration collection beforehand is fine.",
+          "Everyone must design Citizen Companion as described in the brief.",
+          "At the start of Day 1, state which bonus awards you want to enter: multilingual, cultural and/or vision-inspired.",
+          "A prototype counts only for what works when clicked through. Static screens earn few usability points.",
+          "Judges’ decisions are final."
+        ]
+      ],
+      [
+        "Day 1 schedule · 23 December",
+        [
+          "0:00–0:45: opening, talk on Quaid’s vision, brief reveal and rules.",
+          "0:45–1:30: pick the primary user, principle and one-line plan for approval.",
+          "1:30–2:30: create user flows and key sketches.",
+          "2:30–4:30: produce high-fidelity designs in Figma or similar.",
+          "4:30–5:30: build the clickable prototype and test it with one outsider.",
+          "5:30–6:00: submit all deliverables."
+        ]
+      ],
+      [
+        "Main judging · 100 points",
+        [
+          "Understanding of user and problem: 20 · Usability and user flow: 25 · Quaid’s vision: 15 · Visual design and consistency: 15 · Accessibility and local fit: 15 · Presentation: 10.",
+          "Day 2: 5-minute presentations—3 minutes for the demo and 2 minutes for Q&A.",
+          "For a main-prize tie, the higher usability score wins; if still tied, judges vote."
+        ]
+      ],
+      [
+        "Bonus awards",
+        [
+          "Best Multilingual Design: show core flows in Urdu, English and at least two regional languages, with correct scripts, RTL layouts, natural wording and low-literacy support.",
+          "Best Cultural Design: submit a design-system page and apply culturally authentic, credited inspiration across the core flows without reducing usability.",
+          "Best Vision-Inspired Design: submit a principles page linking at least two Quaid principles to specific, visible design decisions with a dignified tone.",
+          "Bonus awards are separate from the main prizes. Teams may win more than one; judges vote for bonus ties."
         ]
       ]
     ],
-    "pdf": "UI UX Design Competition Brief Citizen Companion.pdf",
-    "pdf_label": "Download full UI/UX competition brief (PDF)",
     "registration": "https://docs.google.com/forms/d/e/1FAIpQLSf9Ae2o91r6WJpNGdjBiGDeVH51GGkRKJ98kFp1h1eISFghmA/viewform?usp=publish-editor",
     "date": "Wednesday, 23 December 2026",
     "venue": "Main Lab",
-    "deadline": "Tue, 22 Dec · 6 PM PKT",
-    "pdf_url": "assets/pdfs/ui-ux-competition-brief.pdf"
+    "deadline": "Tue, 22 Dec · 6 PM PKT"
   },
   "skit": {
     "title": "Skit Competition",
