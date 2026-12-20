@@ -130,7 +130,7 @@ const COMPETITIONS = {
     "deadline": "Wed, 23 Dec · 6 PM PKT"
   },
   "hack": {
-    "title": "Web Hackathon",
+    "title": "Mini Hackathon",
     "fee": 400,
     "subtitle": "Digital Pakistan · Quaid’s Vision, Today’s Tech",
     "intro": "Connect one of Quaid-e-Azam’s principles to a real problem in Pakistan and build a working digital prototype.",
@@ -138,7 +138,7 @@ const COMPETITIONS = {
       [
         "About the challenge",
         [
-          "Open to BSSE and BSCS students. Teams have only 2 members.",
+          "Open to all students of FCIT Old Campus and New Campus. Teams have only 2 members.",
           "Choose a principle of Quaid-e-Azam—unity, faith, discipline, integrity, education or equal citizenship—and connect it to a real problem in Pakistan.",
           "Build a practical, working digital prototype for daily life, government services or another citizen-facing sector."
         ]
@@ -171,7 +171,7 @@ const COMPETITIONS = {
         [
           "Evaluation checks the working features, link to Quaid’s vision, usefulness, presentation and innovation.",
           "The idea and thought process will be assessed, and web apps will be security tested.",
-          "The web hackathon result will be announced on 24 December after the repository closes at 11:00 AM."
+          "The Mini Hackathon result will be announced on 24 December after the repository closes at 11:00 AM."
         ]
       ],
       [
