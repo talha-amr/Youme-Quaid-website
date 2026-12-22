@@ -10,7 +10,7 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const filters=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('article.module')];
 filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(f=>f.setAttribute('aria-pressed',f===b));let n=0;cards.forEach(card=>{card.hidden=b.dataset.filter!=='all'&&card.dataset.category!==b.dataset.filter;if(!card.hidden){n++;card.classList.add('shown')}});document.querySelector('#results').textContent=n+(n===1?' competition':' competitions');requestProgress()}));
 if(!reduce&&matchMedia('(pointer:fine)').matches){cards.forEach(card=>{const art=card.querySelector('.card-art');card.addEventListener('pointermove',e=>{const b=card.getBoundingClientRect();art.style.setProperty('--mx',((e.clientX-b.left)/b.width-.5)*14+'px');art.style.setProperty('--my',((e.clientY-b.top)/b.height-.5)*14+'px')});card.addEventListener('pointerleave',()=>{art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px')})})}
-function updateCountdown(){document.querySelectorAll('.count').forEach(el=>{const delta=Date.parse(el.dataset.end)-Date.now();if(delta<=0){el.textContent='Deadline passed';return}const m=Math.floor(delta/60000),d=Math.floor(m/1440),h=Math.floor(m%1440/60),min=m%60;el.textContent=(d?d+'d ':'')+h+'h '+min+'m remaining'})}
+function updateCountdown(){document.querySelectorAll('.count').forEach(el=>{const delta=Date.parse(el.dataset.end)-Date.now();if(delta<=0)return;const m=Math.floor(delta/60000),d=Math.floor(m/1440),h=Math.floor(m%1440/60),min=m%60;el.textContent=(d?d+'d ':'')+h+'h '+min+'m remaining'})}
 updateCountdown();setInterval(updateCountdown,60000);
 
 const detailsData=COMPETITIONS;
